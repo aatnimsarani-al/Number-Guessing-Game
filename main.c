@@ -6,8 +6,6 @@ int main()
     int secretNum = 5;
     int guessNum;
 
-    printf("Guess the number(1 - 10)\n");
-
     while (guessNum != secretNum)
     {
         printf("Enter Your Guess Number:");
